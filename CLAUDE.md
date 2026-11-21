@@ -69,7 +69,7 @@ kybernesis shares its governing principle with its sibling repositories: **modul
 ```
 kybernesis/
 ├── CMakeLists.txt   the project: one header-only target kybernesis::<module> per module; the siblings added once
-├── kernel/ · architecture/ · blocks/ · methods/ · loop/ · record/ · transfer/ · ontology/
+├── kernel/ · architecture/ · blocks/ · methods/ · loop/ · record/ · transfer/ · ontology/ · scorecards/
 ├── architectures/   architecture scripts: the standard architecture, and revisions
 ├── ontologies/      ontologies of facts: the standard architecture's, an invented revision and its mapping
 ├── schema/          the schema stated as categories (framework.cat), checked by kategoria
@@ -121,4 +121,4 @@ When you edit kybernesis inside the infrastructure's `foundations/kybernesis`: c
 
 ## 8. Current State
 
-As of 2026-11-19, eight modules are written and checked (decisions 0003 to 0005; 162 checks in nine programs): `kernel`, `architecture`, `blocks`, `methods`, `loop`, `record` (with methods chosen per block and boundaries carried), `transfer` and `ontology`, with the ontology of the standard architecture's facts (`ontologies/facts.ont`), with the standard architecture (`architectures/standard.arch`) and the schema (`schema/framework.cat`, 42 statements). The record declared archeion a dependency (decision 0004, to be confirmed by the user). The infrastructure's visualization layer draws architectures as computational graphs (`visualization/js/steering/`), its API composes the record and transfer (`api/cpp/science/steering.hpp`), and the Urban Studio's plug-in *From evidence to action* is their first work. The repository is published at `https://github.com/huangwanhong-maker/kybernesis`.
+As of 2026-11-19, eight modules are written and checked (decisions 0003 to 0005; 162 checks in nine programs): `kernel`, `architecture`, `blocks`, `methods`, `loop`, `record` (with methods chosen per block and boundaries carried), `transfer` and `ontology`, with the ontology of the standard architecture's facts (`ontologies/facts.ont`), with the standard architecture (`architectures/standard.arch`) and the schema (`schema/framework.cat`, 42 statements). On 2026-11-22 `scorecards` was added ([decision 0006](development/decisions/0006-scorecards.md)): declared schemes scored on ordinal levels, with their evidence; 186 checks in ten programs. The record declared archeion a dependency (decision 0004, to be confirmed by the user). The infrastructure's visualization layer draws architectures as computational graphs (`visualization/js/steering/`), its API composes the record and transfer (`api/cpp/science/steering.hpp`), and the Urban Studio's plug-in *From evidence to action* is their first work. The repository is published at `https://github.com/huangwanhong-maker/kybernesis`.

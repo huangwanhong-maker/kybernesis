@@ -60,6 +60,7 @@ When a revision changes a block, the methods filling it are re-admitted (`carry`
 | [record](record/README.md) | the trajectory: entries made by a method, observed, filled, amended or reviewed, checked for type, bound and authority; files by digest; branches; a block's method chosen among its alternatives by a sealed act; boundaries carried to the next turn; replay, difference, what rests on what, lineage as W3C PROV; sealed in archeion's journal | draft |
 | [ontology](ontology/README.md) | the ontology of facts as data: registers, kinds, axes nominal and ordered, relations typed by their ends; admitted by constraints and kategoria; records checked; revisions admitted with a mapping (a functor of kinds) and records carried along them | draft |
 | [transfer](transfer/README.md) | practices carried between relational systems by a lens: the square in relations (kategoria) and in laws, support factors, "it will work here" over the readings | draft |
+| [scorecards](scorecards/README.md) | declared schemes of statements scored on ordinal levels: the weakest link, conversion tables, the lower median, thresholds, profiles, and an interval mean only where declared and marked; scores with their evidence; comparisons by order; assessors' agreement; weaknesses as needs ([decision 0006](development/decisions/0006-scorecards.md)) | draft |
 | evolution | policy making as evolution with an honest protocol, on heuresis | planned |
 | constitution | versions of the schema, rules of change, records migrated by kategoria | planned |
 
