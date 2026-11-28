@@ -1,6 +1,6 @@
 # 0005. Methods Chosen per Block, Boundaries Carried, and the Ontology of Facts as Data
 
-- **Status:** Accepted, provisionally
+- **Status:** Accepted, provisionally; its module `ontology` amended by [0007](0007-the-ontology-on-kategoria.md), which moved the general part to kategoria
 - **Date:** 2026-11-19
 - **Decided by:** Claude, at the user's word:
   - on the choice of a block's method: "4 can proceed", the algorithms themselves being "already very well-formed";

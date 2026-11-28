@@ -151,6 +151,8 @@ The ontology of facts is declared as the architecture is. Kinds form a forest or
 
 A revision maps the old ontology to the new. Its map of kinds must be a functor of their orders, decided by kategoria, and must keep each kind's register; an ordered axis must keep its order. A record is a set over the old kinds, carried along the functor by relabelling, which is the left Kan extension of a set-valued functor on the discrete kinds. What the new ontology does not keep for a kind is dropped and said, and what it newly requires is named for the record to supply.
 
+The machinery is general and now kategoria's (its module `ontologies`, theory §9; decision 0007). There the record is read on the order of kinds itself, as the functor sending a kind to the facts beneath it, and carrying is proved to be its left Kan extension along the map of kinds and checked against kategoria's own (Proposition 9.10); of a record that fits, what the carried record lacks is only what the revision newly requires (Proposition 9.11). kybernesis keeps the ontology of facts on it: the architecture's kinds, the order of aboutness as its registers, and one root.
+
 ## 10. References
 
 - Cartwright, N. and Hardie, J. (2012). *Evidence-Based Policy: A Practical Guide to Doing It Better*. Oxford University Press.

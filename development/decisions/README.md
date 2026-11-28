@@ -15,6 +15,7 @@ Each record captures one decision that shapes the structure, interfaces or tooli
 | [0004](0004-the-record-and-transfer.md) | The record and transfer: every value with how it came to be, and practices carried by a lens; archeion declared | Accepted, provisionally |
 | [0005](0005-choices-carrying-and-the-ontology-of-facts.md) | Methods chosen per block, boundaries carried, and the ontology of facts as data, revisable when its constraints and categorical claims hold | Accepted, provisionally |
 | [0006](0006-scorecards.md) | Scorecards: declared schemes of statements scored on ordinal levels, aggregated by rules meaningful on that scale (and an interval mean only where declared, marked), each score with its evidence | Accepted, provisionally |
+| [0007](0007-the-ontology-on-kategoria.md) | The ontology of facts on kategoria's ontologies: the general part moved to kategoria, the ontology of facts and its interface kept here | Accepted, provisionally |
 
 ## 2. Template
 
